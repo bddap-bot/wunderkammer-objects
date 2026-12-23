@@ -72,7 +72,7 @@ def quad(sx: float, sy: float, at=(0, 0, 0)) -> Mesh:
 
 
 def extrude(outline, depth: float) -> Mesh:
-    """A flat polygon in the xz plane, counter-clockwise seen from +y, as a slab from y = -depth/2 to +depth/2; it may be concave if it is star-shaped about its first point's centroid."""
+    """A flat polygon in the xz plane, counter-clockwise seen from +y, as a slab from y = -depth/2 to +depth/2; it may be concave if it is star-shaped about the mean of its points."""
     outline = np.asarray(outline, float)
     n = len(outline)
     centre = outline.mean(0)

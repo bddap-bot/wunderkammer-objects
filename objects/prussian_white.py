@@ -1,6 +1,6 @@
 """One cubic cell of Prussian white, Na2Fe[Fe(CN)6], the sodium-ion cathode, charging and discharging: low-spin iron bonded to carbon and high-spin iron bonded to nitrogen on a rock-salt lattice bridged by cyanide, with a sodium ion in each of the eight cavities.
 
-Charging pulls the sodium out through the cell's open faces, and each ion leaves an electron behind for the current collector: first the high-spin iron gives up its electron (Prussian white to Prussian blue, NaFe[Fe(CN)6]), then the low-spin iron (Prussian yellow, Fe[Fe(CN)6]). Discharge runs it backward.
+Charging pulls the sodium out through one open face of the cell, and each ion leaves an electron behind for the current collector: first the high-spin iron gives up its electron (Prussian white to Prussian blue, NaFe[Fe(CN)6]), then the low-spin iron (Prussian yellow, Fe[Fe(CN)6]). Discharge runs it backward.
 Bond lengths: the DFT cubic Prussian white of Baumgart, Sotoudeh and Groß, "Rhombohedral (R-3) Prussian White as cathode material: an ab-initio study" (ChemRxiv 2023, Table 1): Fe-C 1.878 Å, C-N 1.181 Å, N-Fe 2.190 Å. The sodium-full material is really rhombohedral; this draws the cubic cell.
 """
 import numpy as np

@@ -35,7 +35,7 @@ def ellipsoid(rx: float, ry: float, rz: float, at=(0, 0, 0)) -> Mesh:
     return shapes.translate(shapes.transform(shapes.sphere(1.0, 10, 16), np.diag([rx, ry, rz, 1.0])), at)
 
 
-def nucleotide(phosphates: int) -> Mesh:
+def nucleotide(phosphates: int) -> list[Mesh]:
     """Adenosine and a chain of phosphates pointing out of the binding site."""
     beads = [shapes.sphere(0.45 * NM, 6, 10)] + [shapes.sphere(0.3 * NM, 5, 8, at=(0.55 * NM * (i + 1.4), 0, 0)) for i in range(phosphates)]
     return beads

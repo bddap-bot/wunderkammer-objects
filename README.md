@@ -15,7 +15,7 @@ nix-shell --run 'python3 make.py out engine orrery'   # some of them, into out/
 | `escapement` | a Graham deadbeat escapement beating seconds; data sets the time of day | yes |
 | `tesseract` | a 4D rotation projected to 3D; data picks the planes | yes |
 | `workload` | GPU dial, fan, memory, queue and running jobs from live data | yes |
-| `monitor` | the device it runs on, htop- and nvtop-like: CPU and GPU over 40 s with their temperatures, each core with its clock, memory, the five busiest processes; fed by the host's device feed | yes |
+| `monitor` | the device it runs on, htop- and nvtop-like: CPU and GPU over 40 s with their temperatures, the first eight cores with their clocks, memory, the five busiest processes; fed by the host's device feed | yes |
 | `docking` | caffeine docking into the A2A adenosine receptor, from RCSB PDB 5MZP | yes |
 | `KVCrCN6` | the KV[Cr(CN)6] Prussian-blue magnet's cell with its opposed V and Cr spins | no |
 | `turbofan` | a two-spool high-bypass turbofan laid out like the CFM56-7B; scrub its spools and its bypass and core air | yes |

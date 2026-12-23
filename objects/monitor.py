@@ -1,4 +1,4 @@
-"""The device's own load, htop- and nvtop-like: CPU and GPU over the last 40 seconds with their temperatures, every core with its clock, memory, and the busiest processes."""
+"""The device's own load, htop- and nvtop-like: CPU and GPU over the last 40 seconds with their temperatures, the first eight cores with their clocks, memory, and the busiest processes."""
 import shapes
 from glb import Node
 

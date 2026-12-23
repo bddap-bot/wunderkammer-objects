@@ -1,7 +1,7 @@
 """Caffeine docking into the human adenosine A2A receptor, from the crystal structure RCSB PDB 5MZP (`5mzp.pdb`, an extract).
 
-The binding pocket is drawn as ribbon, one node per helix segment, with licorice side chains of the residues touching caffeine; caffeine is ball-and-stick in CPK colours.
-Its hydrogen bond to Asn253 and its stacking on Phe168 are found from the coordinates, not typed in.
+The binding pocket is drawn as ribbon, one node per segment, with licorice side chains of the residues touching caffeine; caffeine is ball-and-stick in CPK colours.
+Its hydrogen bond to Asn253 is found from the coordinates.
 Rest pose is the bound pose; the program brings caffeine in from the extracellular side and grows the interactions as it settles.
 """
 import math
@@ -54,7 +54,7 @@ def parse():
 
 
 class Parts:
-    """Triangles of one part grouped by colour; glTF draws one colour per node, so each colour after the first is a child."""
+    """Triangles of one part grouped by colour; a `Node` has one colour, so each colour after the first is a child."""
 
     def __init__(self):
         self.groups = defaultdict(lambda: ([], [], []))
